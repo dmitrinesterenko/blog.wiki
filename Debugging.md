@@ -10,6 +10,6 @@ docker-compose with a shell script that runs up the server will exit with code 1
 ```$ docker run -it -v $(pwd):/code --link app_db_1:db app /bin/bash```
 Now you are in container land run the scripts you wish.
 ```abced3# ./scripts/container/install.sh``` to install dependencies 
-```abced3# ./scripts/container/startup_development```` to start up in development mode
+```abced3# ./scripts/container/startup_development``` to start up in development mode
 In a separate tmux window I then 
 ```docker exec -it abced3 /bin/bash```` and ```run iex -S mix test --trace``` there
