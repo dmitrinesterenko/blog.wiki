@@ -1,5 +1,3 @@
-To Understand
-
 Not hardcoded routing
 http://www.phoenixframework.org/docs/routing
 
